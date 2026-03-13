@@ -1,5 +1,6 @@
 from django.shortcuts import render
 
+# Views for tourist attractions app
 def home(request):
     attractions = [
         {'attraction_name': 'Statue of Liberty', 'state': 'New York'},
