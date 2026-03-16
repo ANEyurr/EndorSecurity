@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e14"/>
+      <stop offset="1" stop-color="#101c2b"/>
+    </linearGradient>
+    <radialGradient id="plateGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfd7e2"/>
+      <stop offset="1" stop-color="#8b95a6"/>
+    </linearGradient>
+    <linearGradient id="food1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7cf0b4"/>
+      <stop offset="1" stop-color="#8bb6ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="800" cy="430" r="520" fill="url(#plateGlow)"/>
+
+  <g>
+    <ellipse cx="800" cy="520" rx="520" ry="250" fill="rgba(0,0,0,0.35)"/>
+    <ellipse cx="800" cy="500" rx="520" ry="250" fill="url(#plate)" opacity="0.95"/>
+    <ellipse cx="800" cy="500" rx="440" ry="200" fill="rgba(0,0,0,0.18)"/>
+    <ellipse cx="800" cy="500" rx="430" ry="190" fill="rgba(255,255,255,0.06)"/>
+  </g>
+
+  <g>
+    <path d="M520 520 C560 440 650 390 770 410 C900 430 980 400 1060 450 C1140 500 1120 600 1020 640 C900 690 760 690 640 650 C540 610 480 600 520 520 Z" fill="url(#food1)" opacity="0.85"/>
+    <path d="M610 520 C650 470 720 450 800 460 C900 472 960 452 1010 480 C1065 510 1050 580 980 610 C900 650 800 650 710 620 C640 595 570 585 610 520 Z" fill="rgba(10,14,20,0.28)"/>
+  </g>
+
+  <g opacity="0.95">
+    <circle cx="610" cy="470" r="38" fill="#ff6aa5" opacity="0.85"/>
+    <circle cx="665" cy="445" r="28" fill="#ffd36b" opacity="0.85"/>
+    <circle cx="720" cy="430" r="22" fill="#7cf0b4" opacity="0.85"/>
+    <circle cx="980" cy="470" r="34" fill="#8bb6ff" opacity="0.85"/>
+    <circle cx="1030" cy="445" r="24" fill="#b36bff" opacity="0.85"/>
+  </g>
+
+  <g>
+    <path d="M610 720 C650 690 710 680 770 700 C820 718 870 718 930 700 C990 680 1050 690 1090 720 C990 780 890 810 800 810 C710 810 610 780 610 720 Z" fill="rgba(255,255,255,0.08)"/>
+  </g>
+</svg>

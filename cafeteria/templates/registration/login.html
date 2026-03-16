@@ -1,0 +1,31 @@
+{% extends 'cafeteria/base.html' %}
+
+{% block title %}Cafeteria Login{% endblock %}
+
+{% block content %}
+  <section class="panel panel--narrow">
+    <h1 class="h1">Cafeteria Login</h1>
+
+    {% if form.errors %}
+      <div class="alert" role="alert">Invalid username or password.</div>
+    {% endif %}
+
+    <form class="form" method="post" action="{% url 'cafeteria_login' %}">
+      {% csrf_token %}
+      <div class="field">
+        <label class="label" for="{{ form.username.id_for_label }}">Username</label>
+        {{ form.username }}
+      </div>
+      <div class="field">
+        <label class="label" for="{{ form.password.id_for_label }}">Password</label>
+        {{ form.password }}
+      </div>
+
+      {% if next %}
+        <input type="hidden" name="next" value="{{ next }}" />
+      {% endif %}
+
+      <button class="btn btn--primary" type="submit">Login</button>
+    </form>
+  </section>
+{% endblock %}
